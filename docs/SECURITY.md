@@ -4,7 +4,7 @@ This document gives a short overview of MediaHarbor's current security posture a
 
 ## Supported Version
 
-- `0.2.4`
+- `0.6.10`
 
 ## Security Scope
 
@@ -50,4 +50,6 @@ Include:
 
 - unsigned Windows installers may still trigger SmartScreen warnings
 - bundled tools like `yt-dlp` and `ffmpeg` should be kept up to date
-- `0.2.4` includes official yt-dlp `2026.08.19`, FFmpeg/ffprobe `9.0.2`, current URL-validation and local-encryption hardening, and dependency updates verified by npm audit and Snyk
+- `0.6.10` bundles yt-dlp `2026.11.23` and FFmpeg/ffprobe `9.1`
+- The build dependency tree uses patched versions of `minimatch` and `tar`
+- The production dependency audit reports zero vulnerabilities. The full audit reports 10 moderate findings tied to a [transitive `glob` advisory](https://github.com/advisories/GHSA-c6wh-w8c3-cv3g) in the build dependency tree.

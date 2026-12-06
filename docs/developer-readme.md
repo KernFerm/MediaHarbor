@@ -14,7 +14,7 @@ This guide is for working on MediaHarbor locally, installing dependencies, runni
 
 Before you start, make sure you have:
 
-- Node.js 20 or newer
+- Node.js 22.12.0 or newer
 - npm
 - Windows PowerShell
 - `yt-dlp.exe`
@@ -30,16 +30,16 @@ npm install
 
 This installs Electron, Express, electron-builder, and the rest of the project dependencies.
 
-Current project versions in `0.2.4` include:
+Dependency requirements in `0.6.10` include:
 
-- `electron` `^44.6.0`
-- `electron-builder` `^26.15.3`
-- `express` `^5.1.0`
-- `dotenv` `^18.0.6`
-- `electron-store` `^11.0.2`
+- `electron` `^45.6.1`
+- `electron-builder` `26.18.0`
+- `express` `^5.3.0`
+- `dotenv` `^18.0.10`
+- `electron-store` `^12.0.0`
 - `compression` `^1.8.2`
 - `cors` `^2.8.5`
-- `express-rate-limit` `^8.7.1`
+- `express-rate-limit` `^8.7.5`
 - `helmet` `^8.3.0`
 
 ## Project Tools
@@ -52,7 +52,7 @@ MediaHarbor expects these tools for local media features:
 
 ### yt-dlp
 
-For local development, place the project-approved official `yt-dlp.exe` stable release `2026.08.19` in the project root:
+For local development, place the official `yt-dlp.exe` stable release `2026.11.23` in the project root:
 
 ```text
 MediaHarbor/
@@ -194,7 +194,7 @@ ffmpeg.exe
 ffprobe.exe
 ```
 
-For `0.2.4`, re-check `yt-dlp.exe` before packaging so the Windows build includes the project-approved official `2026.08.19` binary. The bundled FFmpeg and ffprobe executables should report `9.0.2-essentials_build-www.gyan.dev`.
+Before packaging `0.6.10`, run `.\yt-dlp.exe --version`, `.\ffmpeg.exe -version`, and `.\ffprobe.exe -version`. Verify that yt-dlp reports `2026.11.23` and that FFmpeg and ffprobe both report `9.1-essentials_build-www.gyan.dev`.
 
 ## Project Structure
 
